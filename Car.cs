@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Drawing;
-using System.Reflection.Metadata.Ecma335;
-using System.Text;
-
-namespace Labb2Threads
+﻿namespace Labb2Threads
 {
     internal class Car
     {
@@ -16,6 +10,7 @@ namespace Labb2Threads
         public string EventDesc { get; set; }
         public double ExtraTime { get; set; }
         public TimeSpan FinishedAt { get; set; }
+        public int Placement { get; set; }
 
         public Car(string name, int speed)
         {
